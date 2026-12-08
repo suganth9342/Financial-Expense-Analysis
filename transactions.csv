@@ -1,0 +1,240 @@
+Date,Category,Description,Amount,Type
+01-01-2025,Salary,Monthly Salary Deposit,4320.00,Income
+02-01-2025,Rent,Monthly Apartment Rent,1050.00,Expense
+05-01-2025,Utilities,Electricity Bill,92.40,Expense
+08-01-2025,Food,Supermarket Groceries,118.50,Expense
+10-01-2025,Travel,City Metro & Bus Pass,42.00,Expense
+12-01-2025,Utilities,High-Speed Internet,55.00,Expense
+14-01-2025,Education,Online Course Subscription,49.00,Expense
+17-01-2025,Food,Restaurant Dinner,54.20,Expense
+21-01-2025,Shopping,Clothing & Footwear,115.00,Expense
+25-01-2025,Entertainment,Streaming Services,24.99,Expense
+28-01-2025,Healthcare,Pharmacy Prescription,34.50,Expense
+01-02-2025,Salary,Monthly Salary Deposit,4320.00,Income
+02-02-2025,Rent,Monthly Apartment Rent,1050.00,Expense
+06-02-2025,Utilities,Electricity Bill,86.10,Expense
+09-02-2025,Food,Supermarket Groceries,124.80,Expense
+11-02-2025,Travel,Fuel & Highway Toll,58.40,Expense
+13-02-2025,Utilities,Water & Gas Utility,52.30,Expense
+16-02-2025,Food,Coffee Shop & Bakery,16.75,Expense
+19-02-2025,Freelance,Consulting Project Payout,420.00,Income
+22-02-2025,Shopping,Home Essentials,88.60,Expense
+26-02-2025,Entertainment,Gym Membership,45.00,Expense
+01-03-2025,Salary,Monthly Salary Deposit,4350.00,Income
+02-03-2025,Rent,Monthly Apartment Rent,1050.00,Expense
+05-03-2025,Utilities,High-Speed Internet,55.00,Expense
+08-03-2025,Food,Supermarket Groceries,131.20,Expense
+11-03-2025,Education,Technical Books & Guides,58.00,Expense
+14-03-2025,Travel,Train Ticket,64.00,Expense
+18-03-2025,Food,Restaurant Dinner,47.90,Expense
+21-03-2025,Shopping,Electronics Accessories,132.00,Expense
+25-03-2025,Investment,Quarterly Dividend / Interest,145.00,Income
+27-03-2025,Healthcare,Dental Checkup,120.00,Expense
+01-04-2025,Salary,Monthly Salary Deposit,4350.00,Income
+02-04-2025,Rent,Monthly Apartment Rent,1050.00,Expense
+06-04-2025,Utilities,Electricity Bill,81.40,Expense
+09-04-2025,Food,Supermarket Groceries,112.90,Expense
+12-04-2025,Travel,Rideshare Airport Trip,38.50,Expense
+15-04-2025,Food,Lunch Takeout,21.40,Expense
+18-04-2025,Education,Online Course Subscription,49.00,Expense
+21-04-2025,Shopping,Personal Care Items,42.30,Expense
+24-04-2025,Entertainment,Movie Tickets & Snacks,36.00,Expense
+28-04-2025,Utilities,Water & Gas Utility,49.80,Expense
+01-05-2025,Salary,Monthly Salary Deposit,4380.00,Income
+02-05-2025,Rent,Monthly Apartment Rent,1050.00,Expense
+05-05-2025,Utilities,High-Speed Internet,55.00,Expense
+08-05-2025,Food,Fresh Produce Market,52.40,Expense
+11-05-2025,Food,Supermarket Groceries,129.60,Expense
+14-05-2025,Travel,City Metro & Bus Pass,45.00,Expense
+17-05-2025,Freelance,Consulting Project Payout,510.00,Income
+20-05-2025,Shopping,Clothing & Footwear,142.00,Expense
+23-05-2025,Healthcare,Clinic Consultation,75.00,Expense
+27-05-2025,Entertainment,Weekend Concert / Event,78.00,Expense
+01-06-2025,Salary,Monthly Salary Deposit,4380.00,Income
+02-06-2025,Rent,Monthly Apartment Rent,1050.00,Expense
+06-06-2025,Utilities,Electricity Bill,104.20,Expense
+09-06-2025,Food,Supermarket Groceries,136.40,Expense
+12-06-2025,Travel,Train Ticket,82.00,Expense
+15-06-2025,Food,Restaurant Dinner,61.50,Expense
+18-06-2025,Education,Certification Exam Fee,165.00,Expense
+21-06-2025,Shopping,Home Essentials,96.40,Expense
+24-06-2025,Investment,Quarterly Dividend / Interest,158.00,Income
+28-06-2025,Entertainment,Gym Membership,45.00,Expense
+01-07-2025,Salary,Monthly Salary Deposit,4400.00,Income
+02-07-2025,Rent,Monthly Apartment Rent,1050.00,Expense
+05-07-2025,Utilities,Electricity Bill,118.90,Expense
+08-07-2025,Food,Supermarket Groceries,141.00,Expense
+11-07-2025,Travel,Fuel & Highway Toll,67.30,Expense
+14-07-2025,Food,Coffee Shop & Bakery,19.20,Expense
+18-07-2025,Utilities,High-Speed Internet,55.00,Expense
+21-07-2025,Shopping,Clothing & Footwear,128.50,Expense
+24-07-2025,Entertainment,Streaming Services,24.99,Expense
+27-07-2025,Healthcare,Pharmacy Prescription,41.00,Expense
+01-08-2025,Salary,Monthly Salary Deposit,4400.00,Income
+02-08-2025,Rent,Monthly Apartment Rent,1050.00,Expense
+06-08-2025,Utilities,Electricity Bill,114.60,Expense
+09-08-2025,Food,Supermarket Groceries,128.40,Expense
+12-08-2025,Travel,City Metro & Bus Pass,45.00,Expense
+15-08-2025,Freelance,Consulting Project Payout,360.00,Income
+18-08-2025,Education,Online Course Subscription,49.00,Expense
+21-08-2025,Food,Restaurant Dinner,58.00,Expense
+24-08-2025,Shopping,Electronics Accessories,94.00,Expense
+28-08-2025,Utilities,Water & Gas Utility,56.20,Expense
+01-09-2025,Salary,Monthly Salary Deposit,4420.00,Income
+02-09-2025,Rent,Monthly Apartment Rent,1050.00,Expense
+05-09-2025,Utilities,High-Speed Internet,55.00,Expense
+08-09-2025,Food,Supermarket Groceries,133.70,Expense
+11-09-2025,Education,Workshop Registration,95.00,Expense
+14-09-2025,Travel,Rideshare Airport Trip,44.00,Expense
+18-09-2025,Food,Lunch Takeout,24.50,Expense
+21-09-2025,Shopping,Home Essentials,74.80,Expense
+25-09-2025,Investment,Quarterly Dividend / Interest,162.50,Income
+28-09-2025,Entertainment,Gym Membership,45.00,Expense
+01-10-2025,Salary,Monthly Salary Deposit,4420.00,Income
+02-10-2025,Rent,Monthly Apartment Rent,1050.00,Expense
+06-10-2025,Utilities,Electricity Bill,89.30,Expense
+09-10-2025,Food,Supermarket Groceries,138.90,Expense
+12-10-2025,Travel,Fuel & Highway Toll,61.20,Expense
+15-10-2025,Food,Restaurant Dinner,64.00,Expense
+18-10-2025,Shopping,Clothing & Footwear,154.00,Expense
+21-10-2025,Healthcare,Clinic Consultation,85.00,Expense
+24-10-2025,Entertainment,Movie Tickets & Snacks,42.50,Expense
+28-10-2025,Utilities,Water & Gas Utility,54.10,Expense
+01-11-2025,Salary,Monthly Salary Deposit,4450.00,Income
+02-11-2025,Rent,Monthly Apartment Rent,1050.00,Expense
+05-11-2025,Utilities,High-Speed Internet,55.00,Expense
+08-11-2025,Food,Supermarket Groceries,156.40,Expense
+11-11-2025,Shopping,Electronics Accessories,189.00,Expense
+14-11-2025,Travel,Train Ticket,92.00,Expense
+17-11-2025,Freelance,Consulting Project Payout,620.00,Income
+20-11-2025,Food,Restaurant Dinner,79.50,Expense
+23-11-2025,Shopping,Clothing & Footwear,176.00,Expense
+27-11-2025,Education,Technical Books & Guides,62.00,Expense
+01-12-2025,Salary,Monthly Salary Deposit,4450.00,Income
+02-12-2025,Rent,Monthly Apartment Rent,1050.00,Expense
+05-12-2025,Utilities,Electricity Bill,108.50,Expense
+08-12-2025,Food,Supermarket Groceries,168.20,Expense
+11-12-2025,Shopping,Home Essentials,195.00,Expense
+14-12-2025,Travel,Rideshare Airport Trip,65.00,Expense
+17-12-2025,Food,Restaurant Dinner,88.40,Expense
+20-12-2025,Entertainment,Weekend Concert / Event,95.00,Expense
+24-12-2025,Investment,Quarterly Dividend / Interest,184.00,Income
+28-12-2025,Shopping,Clothing & Footwear,210.00,Expense
+01-01-2026,Salary,Monthly Salary Deposit,4520.00,Income
+02-01-2026,Rent,Monthly Apartment Rent,1100.00,Expense
+05-01-2026,Utilities,Electricity Bill,96.80,Expense
+08-01-2026,Food,Supermarket Groceries,132.40,Expense
+11-01-2026,Travel,City Metro & Bus Pass,48.00,Expense
+14-01-2026,Utilities,High-Speed Internet,58.00,Expense
+17-01-2026,Education,Online Course Subscription,55.00,Expense
+20-01-2026,Food,Restaurant Dinner,59.00,Expense
+23-01-2026,Shopping,Personal Care Items,46.50,Expense
+27-01-2026,Entertainment,Streaming Services,27.99,Expense
+01-02-2026,Salary,Monthly Salary Deposit,4520.00,Income
+02-02-2026,Rent,Monthly Apartment Rent,1100.00,Expense
+06-02-2026,Utilities,Electricity Bill,91.20,Expense
+09-02-2026,Food,Supermarket Groceries,129.70,Expense
+12-02-2026,Travel,Fuel & Highway Toll,62.50,Expense
+15-02-2026,Freelance,Consulting Project Payout,480.00,Income
+18-02-2026,Food,Coffee Shop & Bakery,18.40,Expense
+21-02-2026,Shopping,Home Essentials,92.00,Expense
+24-02-2026,Healthcare,Pharmacy Prescription,39.00,Expense
+27-02-2026,Entertainment,Gym Membership,48.00,Expense
+01-03-2026,Salary,Monthly Salary Deposit,4550.00,Income
+02-03-2026,Rent,Monthly Apartment Rent,1100.00,Expense
+05-03-2026,Utilities,High-Speed Internet,58.00,Expense
+08-03-2026,Food,Supermarket Groceries,142.30,Expense
+11-03-2026,Education,Certification Exam Fee,185.00,Expense
+14-03-2026,Travel,Train Ticket,72.00,Expense
+17-03-2026,Food,Restaurant Dinner,56.80,Expense
+21-03-2026,Shopping,Clothing & Footwear,138.00,Expense
+25-03-2026,Investment,Quarterly Dividend / Interest,175.00,Income
+28-03-2026,Utilities,Water & Gas Utility,58.40,Expense
+01-04-2026,Salary,Monthly Salary Deposit,4550.00,Income
+02-04-2026,Rent,Monthly Apartment Rent,1100.00,Expense
+06-04-2026,Utilities,Electricity Bill,87.50,Expense
+09-04-2026,Food,Supermarket Groceries,134.10,Expense
+12-04-2026,Travel,Rideshare Airport Trip,42.00,Expense
+15-04-2026,Food,Lunch Takeout,26.80,Expense
+18-04-2026,Education,Online Course Subscription,55.00,Expense
+21-04-2026,Shopping,Electronics Accessories,118.00,Expense
+24-04-2026,Entertainment,Movie Tickets & Snacks,39.00,Expense
+28-04-2026,Healthcare,Dental Checkup,135.00,Expense
+01-05-2026,Salary,Monthly Salary Deposit,4580.00,Income
+02-05-2026,Rent,Monthly Apartment Rent,1100.00,Expense
+05-05-2026,Utilities,High-Speed Internet,58.00,Expense
+08-05-2026,Food,Fresh Produce Market,58.90,Expense
+11-05-2026,Food,Supermarket Groceries,145.60,Expense
+14-05-2026,Travel,City Metro & Bus Pass,48.00,Expense
+17-05-2026,Freelance,Consulting Project Payout,560.00,Income
+20-05-2026,Shopping,Clothing & Footwear,149.00,Expense
+24-05-2026,Entertainment,Weekend Concert / Event,84.00,Expense
+28-05-2026,Utilities,Water & Gas Utility,53.70,Expense
+01-06-2026,Salary,Monthly Salary Deposit,4580.00,Income
+02-06-2026,Rent,Monthly Apartment Rent,1100.00,Expense
+06-06-2026,Utilities,Electricity Bill,112.40,Expense
+09-06-2026,Food,Supermarket Groceries,149.20,Expense
+12-06-2026,Travel,Train Ticket,88.00,Expense
+15-06-2026,Food,Restaurant Dinner,67.30,Expense
+18-06-2026,Education,Workshop Registration,110.00,Expense
+21-06-2026,Shopping,Home Essentials,104.50,Expense
+25-06-2026,Investment,Quarterly Dividend / Interest,190.00,Income
+28-06-2026,Entertainment,Gym Membership,48.00,Expense
+01-07-2026,Salary,Monthly Salary Deposit,4600.00,Income
+02-07-2026,Rent,Monthly Apartment Rent,1100.00,Expense
+05-07-2026,Utilities,Electricity Bill,124.60,Expense
+08-07-2026,Food,Supermarket Groceries,152.80,Expense
+11-07-2026,Travel,Fuel & Highway Toll,71.40,Expense
+14-07-2026,Food,Coffee Shop & Bakery,21.50,Expense
+18-07-2026,Utilities,High-Speed Internet,58.00,Expense
+21-07-2026,Shopping,Clothing & Footwear,136.00,Expense
+24-07-2026,Entertainment,Streaming Services,27.99,Expense
+28-07-2026,Healthcare,Clinic Consultation,92.00,Expense
+01-08-2026,Salary,Monthly Salary Deposit,4600.00,Income
+02-08-2026,Rent,Monthly Apartment Rent,1100.00,Expense
+06-08-2026,Utilities,Electricity Bill,121.30,Expense
+09-08-2026,Food,Supermarket Groceries,146.90,Expense
+12-08-2026,Travel,City Metro & Bus Pass,48.00,Expense
+15-08-2026,Freelance,Consulting Project Payout,440.00,Income
+18-08-2026,Education,Online Course Subscription,55.00,Expense
+21-08-2026,Food,Restaurant Dinner,63.40,Expense
+24-08-2026,Shopping,Electronics Accessories,105.00,Expense
+28-08-2026,Utilities,Water & Gas Utility,59.80,Expense
+01-09-2026,Salary,Monthly Salary Deposit,4620.00,Income
+02-09-2026,Rent,Monthly Apartment Rent,1100.00,Expense
+05-09-2026,Utilities,High-Speed Internet,58.00,Expense
+08-09-2026,Food,Supermarket Groceries,144.50,Expense
+11-09-2026,Education,Technical Books & Guides,64.00,Expense
+14-09-2026,Travel,Rideshare Airport Trip,49.50,Expense
+18-09-2026,Food,Lunch Takeout,28.20,Expense
+21-09-2026,Shopping,Home Essentials,86.00,Expense
+25-09-2026,Investment,Quarterly Dividend / Interest,198.00,Income
+28-09-2026,Entertainment,Gym Membership,48.00,Expense
+01-10-2026,Salary,Monthly Salary Deposit,4620.00,Income
+02-10-2026,Rent,Monthly Apartment Rent,1100.00,Expense
+06-10-2026,Utilities,Electricity Bill,95.40,Expense
+09-10-2026,Food,Supermarket Groceries,149.80,Expense
+12-10-2026,Travel,Fuel & Highway Toll,65.90,Expense
+15-10-2026,Food,Restaurant Dinner,69.50,Expense
+18-10-2026,Shopping,Clothing & Footwear,168.00,Expense
+21-10-2026,Healthcare,Pharmacy Prescription,44.50,Expense
+24-10-2026,Entertainment,Movie Tickets & Snacks,45.00,Expense
+28-10-2026,Utilities,Water & Gas Utility,57.60,Expense
+01-11-2026,Salary,Monthly Salary Deposit,4650.00,Income
+02-11-2026,Rent,Monthly Apartment Rent,1100.00,Expense
+05-11-2026,Utilities,High-Speed Internet,58.00,Expense
+08-11-2026,Food,Supermarket Groceries,169.40,Expense
+11-11-2026,Shopping,Electronics Accessories,210.00,Expense
+14-11-2026,Travel,Train Ticket,98.00,Expense
+17-11-2026,Freelance,Consulting Project Payout,690.00,Income
+20-11-2026,Food,Restaurant Dinner,84.20,Expense
+23-11-2026,Shopping,Clothing & Footwear,192.00,Expense
+27-11-2026,Education,Online Course Subscription,55.00,Expense
+01-12-2026,Food,Restaurant Dinner,52.00,Expense
+02-12-2026,Travel,City Metro & Bus Pass,24.00,Expense
+03-12-2026,Salary,Monthly Salary Deposit,4650.00,Income
+04-12-2026,Shopping,Clothing & Footwear,185.00,Expense
+05-12-2026,Education,Course Fee,215.00,Expense
+06-12-2026,Rent,Monthly Apartment Rent,1100.00,Expense
+07-12-2026,Utilities,Electricity Bill,114.20,Expense
+08-12-2026,Food,Supermarket Groceries,174.50,Expense
